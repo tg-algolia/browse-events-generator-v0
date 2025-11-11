@@ -1,0 +1,30 @@
+{
+  "name": "browseeventsgen_v0",
+  "version": "1.0.0",
+  "description": "A powerful web application to simulate realistic browse events for Algolia's Dynamic Reranking. Generate authentic user sessions with views, clicks, and conversions to train and test your reranking algorithms.",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently --names \"SERVER,CLIENT\" --prefix-colors \"blue,green\" \"npm run dev:server\" \"npm run dev:client\"",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd client && npm run build",
+    "build": "npm run build:server && npm run build:client",
+    "start:server": "cd server && npm start",
+    "start:client": "cd client && npm run preview",
+    "start": "concurrently --names \"SERVER,CLIENT\" --prefix-colors \"blue,green\" \"npm run start:server\" \"npm run start:client\""
+  },
+  "keywords": [
+    "algolia",
+    "insights",
+    "events",
+    "simulator",
+    "dynamic-reranking"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

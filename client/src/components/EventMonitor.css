@@ -1,0 +1,353 @@
+.event-monitor {
+  background-color: white;
+  border: 2px solid #f3f4f6;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.event-monitor__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+/* Event Breakdown Stats */
+.event-breakdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.event-breakdown__card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid;
+  transition: all 0.2s;
+}
+
+.event-breakdown__card--view {
+  background-color: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.event-breakdown__card--view:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+
+.event-breakdown__card--click {
+  background-color: #faf5ff;
+  border-color: #e9d5ff;
+}
+
+.event-breakdown__card--click:hover {
+  border-color: #d8b4fe;
+  box-shadow: 0 4px 12px rgba(168, 85, 247, 0.1);
+}
+
+.event-breakdown__card--conversion {
+  background-color: #d1fae5;
+  border-color: #a7f3d0;
+}
+
+.event-breakdown__card--conversion:hover {
+  border-color: #6ee7b7;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.1);
+}
+
+.event-breakdown__card--failed {
+  background-color: #fee2e2;
+  border-color: #fecaca;
+}
+
+.event-breakdown__card--failed:hover {
+  border-color: #fca5a5;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.1);
+}
+
+.event-breakdown__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.event-breakdown__card--view .event-breakdown__icon {
+  background-color: #2563eb;
+  color: white;
+}
+
+.event-breakdown__card--click .event-breakdown__icon {
+  background-color: #9333ea;
+  color: white;
+}
+
+.event-breakdown__card--conversion .event-breakdown__icon {
+  background-color: #10b981;
+  color: white;
+}
+
+.event-breakdown__card--failed .event-breakdown__icon {
+  background-color: #ef4444;
+  color: white;
+}
+
+.event-breakdown__content {
+  flex: 1;
+}
+
+.event-breakdown__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.event-breakdown__value {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.event-breakdown__card--view .event-breakdown__value {
+  color: #1e40af;
+}
+
+.event-breakdown__card--click .event-breakdown__value {
+  color: #7e22ce;
+}
+
+.event-breakdown__card--conversion .event-breakdown__value {
+  color: #047857;
+}
+
+.event-breakdown__card--failed .event-breakdown__value {
+  color: #b91c1c;
+}
+
+.event-monitor__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.btn-clear {
+  height: 40px;
+  padding: 0 16px;
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 2px solid #fecaca;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-clear:hover {
+  background-color: #fee2e2;
+}
+
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.filter-btn {
+  height: 40px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn--active {
+  background-color: #5468FF;
+  color: white;
+}
+
+.filter-btn--inactive {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.filter-btn--inactive:hover {
+  background-color: #e5e7eb;
+}
+
+.session-select {
+  height: 40px;
+  padding: 0 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 14px;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.session-select:focus {
+  outline: none;
+  border-color: #5468FF;
+}
+
+.events-list {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.event-card {
+  border: 2px solid;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+
+.event-card--view {
+  background-color: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.event-card--click {
+  background-color: #faf5ff;
+  border-color: #e9d5ff;
+}
+
+.event-card--conversion {
+  background-color: #d1fae5;
+  border-color: #a7f3d0;
+}
+
+.event-card--failed {
+  background-color: #fee2e2;
+  border-color: #fecaca;
+}
+
+.event-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.event-card__header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.event-badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.event-badge--view {
+  background-color: #2563eb;
+  color: white;
+}
+
+.event-badge--click {
+  background-color: #9333ea;
+  color: white;
+}
+
+.event-badge--conversion {
+  background-color: #10b981;
+  color: white;
+}
+
+.event-badge--failed {
+  background-color: #ef4444;
+  color: white;
+}
+
+.event-time {
+  font-size: 14px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.event-session-id {
+  font-size: 12px;
+  font-family: monospace;
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-weight: 600;
+}
+
+.event-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.event-details {
+  font-size: 14px;
+  color: #374151;
+}
+
+.event-detail-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.event-detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.event-detail-label {
+  font-weight: 600;
+  min-width: 70px;
+}
+
+.event-detail-value {
+  font-family: monospace;
+  color: #4b5563;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  color: #6b7280;
+}
+
+.empty-state__icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.empty-state__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.empty-state__message {
+  font-size: 14px;
+  color: #6b7280;
+}

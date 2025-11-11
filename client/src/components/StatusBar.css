@@ -1,0 +1,126 @@
+.status-bar {
+  background-color: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.status-cell {
+  padding: 24px;
+  transition: background-color 0.2s;
+}
+
+.status-cell:not(:last-child) {
+  border-right: 2px solid #e5e7eb;
+}
+
+.status-cell--events:hover {
+  background-color: rgba(84, 104, 255, 0.05);
+}
+
+.status-cell--sessions:hover {
+  background-color: rgba(168, 85, 247, 0.05);
+}
+
+.status-cell--status-idle:hover {
+  background-color: #f9fafb;
+}
+
+.status-cell--status-active:hover {
+  background-color: rgba(16, 185, 129, 0.05);
+}
+
+.status-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.status-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.status-icon--events {
+  background-color: rgba(84, 104, 255, 0.1);
+}
+
+.status-icon--sessions {
+  background-color: #faf5ff;
+}
+
+.status-icon--status-idle {
+  background-color: #f9fafb;
+}
+
+.status-icon--status-active {
+  background-color: #d1fae5;
+}
+
+.status-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.status-icon--events svg {
+  color: #5468FF;
+}
+
+.status-icon--sessions svg {
+  color: #9333ea;
+}
+
+.status-icon--status-idle .status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #9ca3af;
+}
+
+.status-icon--status-active .status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #10b981;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.status-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.status-value {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.status-value--idle {
+  color: #9ca3af;
+}
+
+.status-value--active {
+  color: #10b981;
+}

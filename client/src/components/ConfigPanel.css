@@ -1,0 +1,270 @@
+.config-panel {
+  background-color: white;
+  border: 2px solid #f3f4f6;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.config-panel__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+.config-section {
+  margin-bottom: 32px;
+}
+
+.config-section__title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 16px;
+}
+
+.connection-container {
+  max-width: 1280px;
+}
+
+.connection-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .connection-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group--align-end {
+  justify-content: flex-end;
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 90%;
+  height: 56px;
+  padding: 0 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #5468FF;
+}
+
+.form-input:disabled {
+  background-color: #f9fafb;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.btn {
+  width: 100%;
+  height: 56px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: #5468FF;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #4055E6;
+}
+
+.btn-primary:disabled {
+  background-color: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.btn-success {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn-success:hover:not(:disabled) {
+  background-color: #059669;
+}
+
+.btn-success:disabled {
+  background-color: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  color: white;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #dc2626;
+}
+
+.btn-danger:disabled {
+  background-color: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.facets-params-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 1024px) {
+  .facets-params-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.facet-list {
+  max-height: 480px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.facet-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 12px;
+  transition: background-color 0.2s;
+  margin-bottom: 8px;
+}
+
+.facet-item:hover {
+  background-color: #f9fafb;
+}
+
+.facet-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #5468FF;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.facet-checkbox:focus {
+  outline: 2px solid #5468FF;
+  outline-offset: 2px;
+}
+
+.facet-label {
+  font-size: 16px;
+  color: #374151;
+  font-weight: 500;
+}
+
+.facet-count {
+  color: #9ca3af;
+  font-size: 14px;
+  font-weight: 400;
+  margin-left: 8px;
+}
+
+.params-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.slider-container {
+  width: 100%;
+  padding: 8px 0;
+}
+
+.slider-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.slider-value {
+  color: #5468FF;
+  font-weight: 600;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.error-message {
+  background-color: #fef2f2;
+  border: 2px solid #fecaca;
+  color: #991b1b;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.reranking-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.reranking-enabled {
+  background-color: #ecfdf5;
+  border: 2px solid #a7f3d0;
+  color: #065f46;
+}
+
+.reranking-disabled {
+  background-color: #fef3c7;
+  border: 2px solid #fde68a;
+  color: #92400e;
+}
+
+.reranking-icon {
+  font-size: 20px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.reranking-text {
+  line-height: 1.5;
+}
